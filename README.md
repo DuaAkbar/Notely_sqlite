@@ -20,22 +20,22 @@ A clean and aesthetic Flutter notes app with local SQLite storage, authenticatio
 ### 🔐 Auth Screens
 | Login | Sign Up | Login Error |
 |-------|---------|-------------|
-| ![Login](screenshots/Login.png) | ![Sign Up](screenshots/SignUp_Page.png) | ![Error](screenshots/Error_On_Login.png) |
+| ![Login](Login.png) | ![Sign Up](SignUpPage.png) | ![Error](ErrorOnLogin.png) |
 
 ### 🏠 Home & Notes
 | Home (List View) | Home (Grid View) | Search |
 |-----------------|-----------------|--------|
-| ![Home](screenshots/HomeScreen.png) | ![Grid](screenshots/Grid-List_Toggle.png) | ![Search](screenshots/Search_Functionality.png) |
+| ![Home](HomeScreen.png) | ![Grid](Grid-ListToggle.png) | ![Search](SearchFunctionality.png) |
 
 ### 📝 Note Screens
 | Add Note | Edit Note | Note Detail |
 |----------|-----------|-------------|
-| ![Add](screenshots/AddNotes.png) | ![Edit](screenshots/EditScreen.png) | ![Detail](screenshots/NotesScreen.png) |
+| ![Add](AddNotes.png) | ![Edit](EditScreen.png) | ![Detail](NotesScreen.png) |
 
 ### 🌍 Countries Explorer
 | All Countries | Search |
 |--------------|--------|
-| ![Countries](screenshots/Countries_Screen.png) | ![Search](screenshots/Countries_Search.png) |
+| ![Countries](CountriesScreen.png) | ![Search](/CountriesSearch.png) |
 
 ---
 

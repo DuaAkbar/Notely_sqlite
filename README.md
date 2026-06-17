@@ -20,12 +20,12 @@ A clean and aesthetic Flutter notes app with local SQLite storage, authenticatio
 ### 🔐 Auth Screens
 | Login | Sign Up | Login Error |
 |-------|---------|-------------|
-| ![Login](Login.png) | ![Sign Up](SignUpPage.png) | ![Error](ErrorOnLogin.png) |
+| ![Login](Login.png) | ![Sign Up](SignUp%20Page.png) | ![Error](Error%20On%20Login.png) |
 
 ### 🏠 Home & Notes
 | Home (List View) | Home (Grid View) | Search |
 |-----------------|-----------------|--------|
-| ![Home](HomeScreen.png) | ![Grid](Grid-ListToggle.png) | ![Search](SearchFunctionality.png) |
+| ![Home](HomeScreen.png) | ![Grid](Grid-List%20Toggle.png) | ![Search](Search%20Functionality.png) |
 
 ### 📝 Note Screens
 | Add Note | Edit Note | Note Detail |
@@ -35,7 +35,7 @@ A clean and aesthetic Flutter notes app with local SQLite storage, authenticatio
 ### 🌍 Countries Explorer
 | All Countries | Search |
 |--------------|--------|
-| ![Countries](CountriesScreen.png) | ![Search](/CountriesSearch.png) |
+| ![Countries](Countries%20Screen.png) | ![Search](Countries%20Search.png) |
 
 ---
 

@@ -72,10 +72,10 @@ path: ^1.9.0
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/notely-app.git
+git clone https://github.com/DuaAkbar/Notely_sqlite.git
 
 # Navigate to project
-cd notely-app
+cd Notely_sqlite
 
 # Install dependencies
 flutter pub get
